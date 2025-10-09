@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="tlike87" name="gay kodi" version="1.0" provider-name="tlikeitsmells">
+    <extension point="xbmc.addon.repository" name="tlike87 Repository">
+        <dir>
+            <info compressed="false">https://raw.githubusercontent.com/tlikeitsmells/tlike87/master/repo/zips/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/tlikeitsmells/tlike87/master/repo/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/tlikeitsmells/tlike87/master/repo/zips/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary>gay kodi</summary>
+        <description>DESCRIPTION OF YOUR REPO HERE</description>
+        <disclaimer></disclaimer>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
